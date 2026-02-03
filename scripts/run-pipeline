@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Wrapper to run the pipeline using uv from the repository root
+# Usage: ./scripts/run-pipeline 11
+uv --directory pipeline run python pipeline.py "$@"
